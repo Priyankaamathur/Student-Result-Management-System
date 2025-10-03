@@ -1,2 +1,19 @@
-# Student-Result-Management-System
-Student Result Management System: A Django web app using SQLite for managing student classes, results, and admin tasks. Features include class creation, result updates, and secure admin authentication with a responsive Bootstrap-based UI.
+# Student Result Management System
+
+A Django web application using SQLite to manage student classes, results, and admin tasks.
+
+## Features
+- Admin authentication and dashboard
+- Create, view, and update student classes
+- Manage student results efficiently
+- Responsive UI with Bootstrap
+- Alert messages for success and errors
+
+## Technologies Used
+- Python 3.x
+- Django 5.x
+- SQLite
+- HTML, CSS, Bootstrap
+- JavaScript (basic)
+
+
